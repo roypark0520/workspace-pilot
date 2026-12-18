@@ -11,24 +11,37 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://roypark0520.github.io/workspace-pilot/overview.png">
 <link rel="icon" href="pilot.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=demo1">
 </head>
 <body>
 <header><nav><a class="brand" href="#top"><img src="pilot.png" width="39" height="39" alt="">Workspace Pilot</a>
 <a href="#tour">App tour</a><a href="#install">Setup</a><a href="#faq">FAQ</a><a class="language" lang="ko" hreflang="ko" href="ko.html">한국어</a><a class="dark" href="#download">Get beta ↓</a></nav></header>
 <main id="top">
 <section class="hero">
-<div><p class="tag"><i></i> WORKSPACE PILOT &nbsp; / &nbsp; MACOS</p>
-<h1>Plug in.<br>Pick up <em>where<br>you left off.</em></h1>
-<p class="lead">Workspace Pilot remembers where you put your windows on each display. Unplug your dock or reconnect it, and your open windows return to their usual positions and sizes.</p>
-<a class="button" href="#download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Get the Mac beta</a>
-<p class="note">v0.7.4 &nbsp;·&nbsp; Apple Silicon &nbsp;·&nbsp; Not notarized</p></div>
+<div class="hero-heading"><p class="tag"><i></i> WORKSPACE PILOT &nbsp; / &nbsp; MACOS</p>
+<h1>Plug in.<br>Pick up <em>where<br>you left off.</em></h1></div>
+<div class="showcase" id="video">
+<video controls playsinline preload="none" width="1280" height="720" poster="media/pilot-en.jpg" aria-label="Animation of Workspace Pilot restoring six windows across three displays after docking">
+<source src="media/pilot-en.mp4" type="video/mp4">
+<a href="media/pilot-en.mp4">Open video</a>
+</video>
+<div class="movie-links">
+<a href="media/pilot-en.mp4" target="_blank" rel="noopener">Open video · 0:29 ↗</a>
+<details>
+<summary>Try the layout demo</summary>
 <div class="demo" id="demo">
 <div class="demoHead"><span><i></i> Layout demo</span><span id="count" aria-live="polite">3 displays</span></div>
 <div class="stage" aria-hidden="true"><div class="screen left"></div><div class="screen right"></div><div class="screen mac"></div>
 <div class="app web"><b></b><span></span></div><div class="app editor"><b></b><span></span></div><div class="app text"><b></b><span></span></div></div>
 <div class="switch" aria-label="Display setup"><button aria-pressed="true" data-mode="home">Docked</button><button aria-pressed="false" data-mode="mobile">MacBook only</button></div>
-</div></section>
+</div>
+</details>
+</div>
+</div>
+<div class="hero-copy"><p class="lead">Workspace Pilot remembers where you put your windows on each display. Unplug your dock or reconnect it, and your open windows return to their usual positions and sizes.</p>
+<a class="button" href="#download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Get the Mac beta</a>
+<p class="note">v0.7.4 &nbsp;·&nbsp; Apple Silicon &nbsp;·&nbsp; Not notarized</p></div>
+</section>
 <section class="features">
 <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2 7m-2-7V5m0 6h6m3-4v6l4 2"/></svg><h3>Automatic snapshots</h3><p>Once your windows settle, Smart Memory saves the layout. Revisit the last ten snapshots for each profile.</p></article>
 <article><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8m-4-3v3M2 9h20m-11 0v9"/></svg><h3>Displays and Spaces</h3><p>On compatible setups, windows can return to their original desktops. You can also choose from the HiDPI resolutions your displays support.</p></article>

@@ -11,24 +11,37 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://roypark0520.github.io/workspace-pilot/overview.png">
 <link rel="icon" href="pilot.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=demo1">
 </head>
 <body>
 <header><nav><a class="brand" href="#top"><img src="pilot.png" width="39" height="39" alt="">Workspace Pilot</a>
 <a href="#tour">앱 미리보기</a><a href="#install">설치 방법</a><a href="#faq">FAQ</a><a class="language" lang="en" hreflang="en" href="index.html">English</a><a class="dark" href="#download">베타 다운로드 ↓</a></nav></header>
 <main id="top">
 <section class="hero">
-<div><p class="tag"><i></i> WORKSPACE PILOT &nbsp; / &nbsp; MACOS</p>
-<h1>독을 꽂으면,<br>창은 <em>제자리로.</em></h1>
-<p class="lead">맥북만 쓸 때와 모니터를 연결했을 때의 배치를 따로 기억해요. 자리로 돌아오면 열어 둔 창도 익숙한 위치와 크기로 돌아옵니다.</p>
-<a class="button" href="#download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Mac용 베타 받기</a>
-<p class="note">v0.7.4 &nbsp;·&nbsp; Apple Silicon &nbsp;·&nbsp; Apple 공증 전</p></div>
+<div class="hero-heading"><p class="tag"><i></i> WORKSPACE PILOT &nbsp; / &nbsp; MACOS</p>
+<h1>독을 꽂으면,<br>창은 <em>제자리로.</em></h1></div>
+<div class="showcase" id="video">
+<video controls playsinline preload="none" width="1280" height="720" poster="media/pilot-ko.jpg" aria-label="Workspace Pilot이 독 재연결 후 창 6개를 세 화면에 복원하는 애니메이션">
+<source src="media/pilot-ko.mp4" type="video/mp4">
+<a href="media/pilot-ko.mp4">영상 열기</a>
+</video>
+<div class="movie-links">
+<a href="media/pilot-ko.mp4" target="_blank" rel="noopener">영상 열기 · 0:29 ↗</a>
+<details>
+<summary>배치 시뮬레이션</summary>
 <div class="demo" id="demo">
 <div class="demoHead"><span><i></i> 배치 시뮬레이션</span><span id="count" aria-live="polite">디스플레이 3대</span></div>
 <div class="stage" aria-hidden="true"><div class="screen left"></div><div class="screen right"></div><div class="screen mac"></div>
 <div class="app web"><b></b><span></span></div><div class="app editor"><b></b><span></span></div><div class="app text"><b></b><span></span></div></div>
 <div class="switch" aria-label="화면 구성 예시"><button aria-pressed="true" data-mode="home">독 연결</button><button aria-pressed="false" data-mode="mobile">맥북만 사용</button></div>
-</div></section>
+</div>
+</details>
+</div>
+</div>
+<div class="hero-copy"><p class="lead">맥북만 쓸 때와 모니터를 연결했을 때의 배치를 따로 기억해요. 자리로 돌아오면 열어 둔 창도 익숙한 위치와 크기로 돌아옵니다.</p>
+<a class="button" href="#download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Mac용 베타 받기</a>
+<p class="note">v0.7.4 &nbsp;·&nbsp; Apple Silicon &nbsp;·&nbsp; Apple 공증 전</p></div>
+</section>
 <section class="features">
 <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2 7m-2-7V5m0 6h6m3-4v6l4 2"/></svg><h3>저장 버튼 없이 기억</h3><p>배치가 안정되면 자동으로 기록합니다. 프로필마다 최근 배치 10개를 다시 불러올 수 있어요.</p></article>
 <article><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8m-4-3v3M2 9h20m-11 0v9"/></svg><h3>모니터부터 데스크탑까지</h3><p>호환성 검사를 통과한 구성에서는 창이 있던 데스크탑까지 복원해요. 지원되는 HiDPI 해상도도 선택할 수 있어요.</p></article>

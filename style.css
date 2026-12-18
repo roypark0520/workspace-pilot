@@ -29,3 +29,25 @@ html[lang=en] .lead{line-height:1.6}
 @media(max-width:850px){.hero{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){html[lang=en] h1{font-size:clamp(34px,10vw,48px)}.tabs button{padding-inline:10px}nav .brand{white-space:nowrap}.tabs,.switch{max-width:100%}footer{flex-wrap:wrap}}
 @media(max-width:385px){nav .dark{display:none}.tabs button,.switch button{padding-inline:7px}#download .button{font-size:15px}}
+
+/* Keep the movie in the first screen and retain the interactive demo. */
+.hero{grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:0 5%}
+.hero-heading{align-self:end}
+.hero-copy{align-self:start}
+.showcase{grid-column:2;grid-row:1 / span 2;min-width:0}
+.showcase video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#101331;border-radius:20px;box-shadow:0 15px 36px #25236126}
+.movie-links{position:relative;margin-top:14px;text-align:left}
+.movie-links>a{position:absolute;right:0;top:0;padding:6px 0;font-size:14px;color:#5544d8;font-weight:600}
+.movie-links>a:hover{text-decoration:underline}
+.movie-links details{border:0}
+.movie-links summary{width:max-content;max-width:63%;justify-content:flex-start;gap:8px;padding:6px 0;font-size:14px;line-height:1.7}
+.movie-links summary:after{line-height:1}
+.movie-links .demo{margin-top:14px}
+@media(max-width:850px){
+ .hero{grid-template-columns:minmax(0,1fr);padding-top:34px}
+ .showcase{grid-column:1;grid-row:auto;width:100%;max-width:640px;margin:0 auto 24px}
+ .hero-heading h1{margin:14px 0 24px}
+ .showcase video{border-radius:15px}
+ .movie-links{margin-top:10px}
+}
+@media(max-width:385px){.movie-links summary,.movie-links>a{font-size:12px}}
