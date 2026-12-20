@@ -4,15 +4,19 @@
 
 Workspace Pilot remembers a separate window layout for each display setup on your Mac. Keep your editor on one monitor and your browser on another. Unplug your dock to work on your MacBook, then reconnect it to put your open windows back where you left them.
 
-**[See how it works](https://roypark0520.github.io/workspace-pilot/)** · [Download the 0.7.4 beta](https://github.com/roypark0520/workspace-pilot/releases/download/v0.7.4/Workspace-Pilot-0.7.4-EN-KO.zip) · [Report an issue](https://github.com/roypark0520/workspace-pilot/issues)
+**[See how it works](https://roypark0520.github.io/workspace-pilot/)** · [Download the 0.7.5 beta](https://github.com/roypark0520/workspace-pilot/releases/download/v0.7.5/Workspace-Pilot-0.7.5-EN-KO.zip) · [Report an issue](https://github.com/roypark0520/workspace-pilot/issues)
 
-> This locally signed beta has not been notarized by Apple. If macOS blocks it, stop testing and leave your security settings unchanged.
+> The app and DMG are signed with Developer ID and notarized by Apple. If window controls stop working after the update, review Accessibility permissions.
 
 ## Getting started
 
 1. Unzip the download. It includes a DMG and a testing guide in English followed by Korean. Quit any previous version, open the DMG and drag Workspace Pilot into Applications.
 2. Launch the app from Applications. Review window control permissions. On macOS 27.3, see [System & App Protection Override](https://support.apple.com/en-us/149699). Limit access to the apps you need where possible. Screen Recording is not required.
 3. Arrange your windows. Wait about 10 seconds for the first snapshot, then choose **Allow Auto Restore**. Repeat once for each display setup, including the MacBook on its own.
+
+## New in 0.7.5
+
+After a quick dock reconnect or screen unlock, Workspace Pilot rechecks the display setup. It looks twice more for windows that appear late and restores only those it can match. Simulated tests covered delayed windows. Physical dock cycling still needs testing.
 
 ## New in 0.7.4
 
@@ -28,7 +32,7 @@ Seven test windows on three displays passed restore and undo. Dock events were s
 
 This repository hosts the website and beta downloads. Keep personal and company information, window titles, file names, screenshots and profile backups out of public issues.
 
-**SHA-256 (EN-KO ZIP)** `7c1dd6d95c0a7e8ea5ee60594c7312acbffd2f67e8d4a9bc13a995f8d73fccd1`
+**SHA-256 (EN-KO ZIP)** `35ef11b868a439d0a49e03b936bf13b88a7f32d9c51caef552b51c5bf3d6163e`
 
 ---
 
@@ -36,11 +40,15 @@ This repository hosts the website and beta downloads. Keep personal and company 
 
 맥북에 외장 모니터를 연결하거나 분리할 때, 열어 둔 창의 위치와 크기를 화면 구성에 맞춰 복원하는 macOS 앱입니다.
 
-**[소개 및 설치 안내](https://roypark0520.github.io/workspace-pilot/ko.html)** · [0.7.4 베타 다운로드](https://github.com/roypark0520/workspace-pilot/releases/download/v0.7.4/Workspace-Pilot-0.7.4-EN-KO.zip) · [피드백](https://github.com/roypark0520/workspace-pilot/issues)
+**[소개 및 설치 안내](https://roypark0520.github.io/workspace-pilot/ko.html)** · [0.7.5 베타 다운로드](https://github.com/roypark0520/workspace-pilot/releases/download/v0.7.5/Workspace-Pilot-0.7.5-EN-KO.zip) · [피드백](https://github.com/roypark0520/workspace-pilot/issues)
 
-> Apple 공증 전의 로컬 서명 베타입니다. macOS에서 실행을 차단할 수 있습니다. 차단되면 보안 설정을 바꾸지 말고 사용을 중단해 주세요.
+> 앱과 DMG 모두 Developer ID 서명과 Apple 공증을 마쳤습니다. 업데이트 후 창 제어가 작동하지 않으면 손쉬운 사용 권한을 확인하세요.
 
 ![테스트용 배치가 표시된 Workspace Pilot 개요](overview.png)
+
+## 0.7.5 변경 사항
+
+독을 빠르게 다시 연결하거나 잠금을 해제하면 모니터 구성을 다시 확인합니다. 늦게 나타나는 창을 두 번 더 찾아 일치한 창만 복원합니다. 늦게 나타나는 창은 모의 시험했고, 실제 독 탈착은 추가 확인이 필요합니다.
 
 ## 0.7.4 변경 사항
 
@@ -57,10 +65,10 @@ This repository hosts the website and beta downloads. Keep personal and company 
 
 ## 설치
 
-1. ZIP에서 영문 다음에 한국어가 나오는 테스트 안내서를 확인하세요. 압축을 풀고 DMG를 열어 앱을 응용 프로그램 폴더에 복사하세요.
-2. 이전 버전을 종료하고 새 앱을 실행하세요. 첫 화면에서 한국어를 선택하고 안내에 따라 권한을 설정하세요.
+1. ZIP에서 영문 다음에 한국어가 나오는 테스트 안내서를 확인하세요. 이전 버전을 종료한 뒤 압축을 풀고 DMG를 열어 앱을 응용 프로그램 폴더에 복사하세요.
+2. 응용 프로그램 폴더에서 새 앱을 실행하세요. 첫 화면에서 한국어를 선택하고 안내에 따라 권한을 설정하세요.
 3. 일반 창을 배치하고 약 10초간 기다린 뒤 첫 기록이 나타나면 자동 복원을 허용하세요. 독을 연결한 상태와 분리한 상태에서 각각 설정하세요.
 
-ZIP 파일의 SHA-256 값은 `7c1dd6d95c0a7e8ea5ee60594c7312acbffd2f67e8d4a9bc13a995f8d73fccd1`입니다.
+ZIP 파일의 SHA-256 값은 `35ef11b868a439d0a49e03b936bf13b88a7f32d9c51caef552b51c5bf3d6163e`입니다.
 
 이 저장소는 앱 소개 및 설치 파일 배포용입니다. 문제를 제보할 때는 공개 게시판에 창 제목·파일명·화면 캡처·프로필 등 개인 정보나 회사 정보를 올리지 마세요.
