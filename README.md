@@ -6,6 +6,10 @@ Workspace Pilot remembers a separate window layout for each display setup on you
 
 **[See how it works](https://roypark0520.github.io/workspace-pilot/)** · [Download the 0.7.5 beta](https://github.com/roypark0520/workspace-pilot/releases/download/v0.7.5/Workspace-Pilot-0.7.5-EN-KO.zip) · [Report an issue](https://github.com/roypark0520/workspace-pilot/issues)
 
+[![See six windows return to three displays and learn how to enable auto restore](media/pilot-en.jpg)](https://roypark0520.github.io/workspace-pilot/#video)
+
+**[▶ Watch the 34-second tour](https://roypark0520.github.io/workspace-pilot/#video)** · [Download MP4](https://github.com/roypark0520/workspace-pilot/raw/refs/heads/main/media/pilot-en.mp4)
+
 > The app and DMG are signed with Developer ID and notarized by Apple. If window controls stop working after the update, review Accessibility permissions.
 
 ## Getting started
@@ -41,6 +45,10 @@ This repository hosts the website and beta downloads. Keep personal and company 
 맥북에 외장 모니터를 연결하거나 분리할 때, 열어 둔 창의 위치와 크기를 화면 구성에 맞춰 복원하는 macOS 앱입니다.
 
 **[소개 및 설치 안내](https://roypark0520.github.io/workspace-pilot/ko.html)** · [0.7.5 베타 다운로드](https://github.com/roypark0520/workspace-pilot/releases/download/v0.7.5/Workspace-Pilot-0.7.5-EN-KO.zip) · [피드백](https://github.com/roypark0520/workspace-pilot/issues)
+
+[![창 6개를 세 화면에 복원하고 자동 복원을 설정하는 방법](media/pilot-ko.jpg)](https://roypark0520.github.io/workspace-pilot/ko.html#video)
+
+**[▶ 한국어 소개 영상 보기 · 34초](https://roypark0520.github.io/workspace-pilot/ko.html#video)** · [MP4 다운로드](https://github.com/roypark0520/workspace-pilot/raw/refs/heads/main/media/pilot-ko.mp4)
 
 > 앱과 DMG 모두 Developer ID 서명과 Apple 공증을 마쳤습니다. 업데이트 후 창 제어가 작동하지 않으면 손쉬운 사용 권한을 확인하세요.
 
